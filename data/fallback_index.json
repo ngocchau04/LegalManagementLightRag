@@ -1,0 +1,5 @@
+{
+  "index_type": "fallback_tfidf_like",
+  "total_chunks": 1741,
+  "chunks_path": "data/chunks.jsonl"
+}

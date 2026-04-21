@@ -1,0 +1,8 @@
+{
+  "mode": "lightrag",
+  "chunks_path": "data/chunks.jsonl",
+  "index_dir": "data",
+  "details": {
+    "engine": "LightRAG"
+  }
+}

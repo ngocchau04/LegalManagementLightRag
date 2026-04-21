@@ -1,0 +1,32 @@
+﻿{
+  "documents": [
+    {
+      "document_id": "labor_code_10_2012_qh13",
+      "title": "Labor Code No. 10/2012/QH13",
+      "code_number": "10/2012/QH13",
+      "raw_file_patterns": [
+        "*LuatLaoDongNam2012*.pdf",
+        "*10*2012*QH13*.pdf",
+        "*10_2012_QH13*.pdf",
+        "*10-2012-QH13*.pdf"
+      ],
+      "effective_from": "2013-05-01",
+      "effective_to": "2020-12-31",
+      "replaced_by": "labor_code_45_2019_qh14"
+    },
+    {
+      "document_id": "labor_code_45_2019_qh14",
+      "title": "Labor Code No. 45/2019/QH14",
+      "code_number": "45/2019/QH14",
+      "raw_file_patterns": [
+        "*LuatLaoDongNam2019*.pdf",
+        "*45*2019*QH14*.pdf",
+        "*45_2019_QH14*.pdf",
+        "*45-2019-QH14*.pdf"
+      ],
+      "effective_from": "2021-01-01",
+      "effective_to": null,
+      "replaces": "labor_code_10_2012_qh13"
+    }
+  ]
+}
